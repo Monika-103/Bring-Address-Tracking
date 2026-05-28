@@ -1,0 +1,10 @@
+{
+  "name": "bring-shipping-address",
+  "private": true,
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@preact/signals": "^2.3.x",
+    "@shopify/ui-extensions": "2026.4.x"
+  }
+}
